@@ -18,7 +18,7 @@
     "type": "git",
     "url": "git+https://github.com/aqiu817/dsh-llm-kilo-gateway.git"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "aqiu817 (https://github.com/aqiu817)",
   "type": "module",
   "main": "lib/index.js",

@@ -1,7 +1,7 @@
 # dsh-llm-kilo-gateway
 
 [![test](https://github.com/aqiu817/dsh-llm-kilo-gateway/actions/workflows/test.yml/badge.svg)](https://github.com/aqiu817/dsh-llm-kilo-gateway/actions/workflows/test.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 
 [中文](./README.md) | **English**
 
@@ -382,7 +382,7 @@ cover parts normally guaranteed by a build.
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+Apache-2.0 — see [LICENSE](./LICENSE).
 
 This is a third-party client and is not affiliated with Kilo. Before using it, read
 [Kilo's Terms of Service](https://kilo.ai/terms) and

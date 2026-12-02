@@ -1,7 +1,7 @@
 # dsh-llm-kilo-gateway
 
 [![test](https://github.com/aqiu817/dsh-llm-kilo-gateway/actions/workflows/test.yml/badge.svg)](https://github.com/aqiu817/dsh-llm-kilo-gateway/actions/workflows/test.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 
 **中文** | [English](./README.en.md)
 
@@ -333,7 +333,7 @@ npm test    # 74 项测试，全部离线
 
 ## 许可证
 
-MIT — 见 [LICENSE](./LICENSE)。
+Apache-2.0 — 见 [LICENSE](./LICENSE)。
 
 本项目为第三方客户端，与 Kilo 无隶属关系。使用前请自行阅读
 [Kilo 服务条款](https://kilo.ai/terms) 与
